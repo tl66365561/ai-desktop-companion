@@ -1,0 +1,23 @@
+{
+  "name": "ai-desktop-companion",
+  "version": "1.0.0",
+  "description": "AI桌面虚拟伙伴助手",
+  "main": "src/main/index.js",
+  "scripts": {
+    "start": "node scripts/start.js",
+    "dev": "node scripts/start.js --dev"
+  },
+  "keywords": [
+    "electron",
+    "ai",
+    "desktop-pet"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^22.0.0"
+  },
+  "dependencies": {
+    "axios": "^1.6.0"
+  }
+}

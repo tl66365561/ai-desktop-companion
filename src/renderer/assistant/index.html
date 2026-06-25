@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI助手</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="assistant-container">
+    <!-- 侧边栏 -->
+    <aside class="sidebar">
+      <div class="character-profile">
+        <div class="character-avatar">🐱</div>
+        <h3>小猫娘</h3>
+        <p>你的专属AI伙伴</p>
+      </div>
+
+      <nav class="sidebar-nav">
+        <a href="#" class="nav-item active" data-tab="chat">
+          💬 对话
+        </a>
+        <a href="#" class="nav-item" data-tab="memory">
+          🧠 记忆
+        </a>
+        <a href="#" class="nav-item" data-tab="tasks">
+          ✅ 任务
+        </a>
+        <a href="#" class="nav-item" data-tab="settings">
+          ⚙️ 设置
+        </a>
+      </nav>
+    </aside>
+
+    <!-- 主内容区 -->
+    <main class="main-content">
+      <!-- 对话页面 -->
+      <div class="tab-content active" id="chatTab">
+        <div class="chat-header">
+          <h2>💬 对话</h2>
+          <button class="btn-clear" id="clearChatBtn">清空对话</button>
+        </div>
+
+        <div class="chat-messages" id="chatMessages">
+          <div class="message assistant">
+            <div class="message-avatar">🐱</div>
+            <div class="message-content">
+              <p>你好呀！我是你的AI伙伴小猫娘~ 有什么可以帮你的吗？</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="chat-input-container">
+          <textarea
+            id="chatInput"
+            placeholder="输入消息... (Shift+Enter换行，Enter发送)"
+            rows="1"
+          ></textarea>
+          <button class="btn-send" id="sendBtn">发送</button>
+        </div>
+      </div>
+
+      <!-- 记忆页面 -->
+      <div class="tab-content" id="memoryTab">
+        <div class="tab-header">
+          <h2>🧠 记忆系统</h2>
+        </div>
+        <div class="memory-content">
+          <p class="placeholder">记忆功能开发中...</p>
+        </div>
+      </div>
+
+      <!-- 任务页面 -->
+      <div class="tab-content" id="tasksTab">
+        <div class="tab-header">
+          <h2>✅ 任务管理</h2>
+        </div>
+        <div class="tasks-content">
+          <p class="placeholder">任务功能开发中...</p>
+        </div>
+      </div>
+
+      <!-- 设置页面 -->
+      <div class="tab-content" id="settingsTab">
+        <div class="tab-header">
+          <h2>⚙️ 设置</h2>
+        </div>
+        <div class="settings-content">
+          <p class="placeholder">设置功能开发中...</p>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

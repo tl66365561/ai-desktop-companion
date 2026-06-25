@@ -1,0 +1,99 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  overflow: hidden;
+  background: transparent;
+  -webkit-app-region: drag; /* 允许拖动 */
+}
+
+.pet-container {
+  position: relative;
+  width: 200px;
+  height: 200px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.pet-character {
+  font-size: 100px;
+  cursor: pointer;
+  user-select: none;
+  transition: transform 0.3s ease;
+  animation: float 3s ease-in-out infinite;
+  -webkit-app-region: no-drag; /* 角色本身不可拖动，用于点击 */
+}
+
+.pet-character:hover {
+  transform: scale(1.1);
+}
+
+.pet-character:active {
+  transform: scale(0.95);
+}
+
+/* 浮动动画 */
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+/* 气泡提示 */
+.pet-bubble {
+  position: absolute;
+  bottom: 20px;
+  background: white;
+  padding: 10px 15px;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  font-size: 12px;
+  color: #333;
+  white-space: nowrap;
+  opacity: 0;
+  transform: translateY(10px);
+  transition: opacity 0.3s, transform 0.3s;
+  pointer-events: none;
+  -webkit-app-region: no-drag;
+}
+
+.pet-bubble::after {
+  content: '';
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  border: 8px solid transparent;
+  border-top-color: white;
+}
+
+.pet-bubble.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* 不同状态的样式 */
+.pet-character.idle {
+  animation: float 3s ease-in-out infinite;
+}
+
+.pet-character.happy {
+  animation: bounce 0.5s ease;
+}
+
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+}

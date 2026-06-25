@@ -1,0 +1,12 @@
+# npm镜像配置（可选，国内用户推荐）
+# 复制此文件为 .npmrc 使用
+
+# 淘宝npm镜像
+registry=https://registry.npmmirror.com
+
+# Electron下载镜像
+ELECTRON_MIRROR=https://npmmirror.com/mirrors/electron/
+
+# 其他可选配置
+# sass_binary_site=https://npmmirror.com/mirrors/node-sass
+# phantomjs_cdnurl=https://npmmirror.com/mirrors/phantomjs

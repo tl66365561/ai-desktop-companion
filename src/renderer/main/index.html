@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>我的角色 - AI桌面伙伴</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="main-container">
+    <!-- 侧边栏 -->
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <h2>🤖 AI伙伴</h2>
+      </div>
+      <nav class="sidebar-nav">
+        <a href="#" class="nav-item active">
+          <span>📋</span> 我的角色
+        </a>
+        <a href="#" class="nav-item">
+          <span>➕</span> 创建角色
+        </a>
+        <a href="#" class="nav-item">
+          <span>⚙️</span> 设置
+        </a>
+        <a href="#" class="nav-item" id="logoutBtn">
+          <span>🚪</span> 退出登录
+        </a>
+      </nav>
+    </aside>
+
+    <!-- 主内容区 -->
+    <main class="main-content">
+      <header class="content-header">
+        <h1>我的角色</h1>
+        <button class="btn-create" id="createCharacterBtn">
+          ➕ 创建新角色
+        </button>
+      </header>
+
+      <!-- 角色列表 -->
+      <div class="character-grid" id="characterGrid">
+        <!-- 角色卡片将通过JS动态生成 -->
+        <div class="character-card demo" data-id="demo-1">
+          <div class="character-image">
+            <div class="placeholder-image">🐱</div>
+          </div>
+          <div class="character-info">
+            <h3>小猫娘</h3>
+            <p>活泼可爱的虚拟伙伴</p>
+          </div>
+          <div class="character-actions">
+            <button class="btn-launch">启动</button>
+            <button class="btn-edit">编辑</button>
+            <button class="btn-delete">删除</button>
+          </div>
+        </div>
+
+        <div class="character-card demo" data-id="demo-2">
+          <div class="character-image">
+            <div class="placeholder-image">🐶</div>
+          </div>
+          <div class="character-info">
+            <h3>小柴犬</h3>
+            <p>忠诚友善的陪伴助手</p>
+          </div>
+          <div class="character-actions">
+            <button class="btn-launch">启动</button>
+            <button class="btn-edit">编辑</button>
+            <button class="btn-delete">删除</button>
+          </div>
+        </div>
+
+        <!-- 创建卡片 -->
+        <div class="character-card create-card" id="createCard">
+          <div class="create-icon">➕</div>
+          <p>创建新角色</p>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
